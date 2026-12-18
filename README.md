@@ -29,4 +29,4 @@ sério por dentro.
 ### Vamos conversar
 
 - Site: [kpasistemas.com.br](https://kpasistemas.com.br)
-- E-mail comercial: comercial@kpasistemas.com.br
+- E-mail: kaue@kpasistemas.com.br
